@@ -62,11 +62,11 @@ export const Route = createRootRouteWithContext<MyRouterContext>()({
       },
       {
         property: 'og:url',
-        content: 'https://cibilex.fun',
+        content: 'https://cibilex.com',
       },
       {
         property: 'og:image',
-        content: 'https://cibilex.fun/avatar.png',
+        content: 'https://cibilex.com/avatar.png',
       },
       // Twitter
       {
@@ -84,13 +84,13 @@ export const Route = createRootRouteWithContext<MyRouterContext>()({
       },
       {
         name: 'twitter:image',
-        content: 'https://cibilex.fun/avatar.png',
+        content: 'https://cibilex.com/avatar.png',
       },
     ],
     links: [
       {
         rel: 'canonical',
-        href: 'https://cibilex.fun',
+        href: 'https://cibilex.com',
       },
       {
         rel: 'stylesheet',

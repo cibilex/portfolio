@@ -1,13 +1,13 @@
 # Mehmet İLHAN — Full Stack Developer
 
-[![Portfolio](https://img.shields.io/badge/Live%20Demo-cibilex.fun-blue?style=for-the-badge&logo=vercel)](https://cibilex.fun/)
+[![Portfolio](https://img.shields.io/badge/Live%20Demo-cibilex.com-blue?style=for-the-badge&logo=vercel)](https://cibilex.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/cibilex)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/cibilex)
 
 Welcome to the repository of my personal portfolio. I am a **Full Stack Developer** based in Turkey, dedicated to building high-performance web applications with modern technologies. My focus is on **clean architecture**, **code quality**, and **long-term maintainability**.
 
 ## 🚀 Live Demo
-Visit the live site here: [**cibilex.fun**](https://cibilex.fun/)
+Visit the live site here: [**cibilex.com**](https://cibilex.com/)
 
 ## 🛠️ Tech Stack
 
