@@ -11,10 +11,10 @@ export const projects: Array<{
 }> = [
   {
     icon: Sparkles,
-    name: 'cibilex.fun',
+    name: 'Portfolio',
     description:
       'My personal portfolio with interactive 3D cards and smooth animations.',
-    url: 'https://cibilex.fun',
+    url: 'https://cibilex.com',
     color: '#8b5cf6',
     tags: ['React', 'TanStack Start', 'Tailwind', 'Motion'],
   },
@@ -23,7 +23,7 @@ export const projects: Array<{
     name: 'XForm',
     description:
       'A Telegram bot to create and answer forms, with a web dashboard to view your forms.',
-    url: 'https://xform.cibilex.fun',
+    url: 'https://xform.cibilex.com',
     color: '#229ed9',
     tags: ['Telegram Bot', 'Vue', 'Vite'],
   },
