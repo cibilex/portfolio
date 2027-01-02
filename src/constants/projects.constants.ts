@@ -23,7 +23,7 @@ export const projects: Array<{
     name: 'XForm',
     description:
       'A Telegram bot to create and answer forms, with a web dashboard to view your forms.',
-    url: 'https://xform.cibilex.com',
+    url: 'https://xformbot.cibilex.com',
     color: '#229ed9',
     tags: ['Telegram Bot', 'Vue', 'Vite'],
   },
